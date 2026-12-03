@@ -1,0 +1,6 @@
+case_id,requirement,speed_kmh,decel_ms2,gradient_permille,reaction_s,expected_m
+TC-CSV-01,REQ-01,80,0.7,0,2.0,397.18
+TC-CSV-02,REQ-01,100,1.0,0,1.5,427.47
+TC-CSV-03,REQ-06,100,0.7,20,2.0,486.04
+TC-CSV-04,REQ-06,100,0.7,-20,2.0,821.34
+TC-CSV-05,REQ-01,160,1.5,0,3.0,791.77
